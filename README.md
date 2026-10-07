@@ -16,7 +16,7 @@ MSc dissertation project, Statistical Data Science @ University of Birmingham.
 - 21 predictors: inventory and supply, demand signals, supplier performance, operational flags
 - Backorder prevalence: **0.669%** in training — severe imbalance is the central challenge here
 
-  <img width="1750" height="1148" alt="01_class_distribution" src="https://github.com/user-attachments/assets/cf91a97d-f27e-49c8-b8f9-4d7c20c3c334" />
+  <img width="320" height="550" alt="01_class_distribution" src="https://github.com/user-attachments/assets/cf91a97d-f27e-49c8-b8f9-4d7c20c3c334" />
 
 ## How the analysis is structured
 
